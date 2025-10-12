@@ -1,0 +1,1 @@
+**For the diagrams, refer:** [Notification System Notes](../notes/notification-system.md)
